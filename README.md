@@ -1,0 +1,1 @@
+# Null_pointer_DesignPattern
